@@ -1,8 +1,4 @@
-public with sharing class Techzy {
-    public Techzy() {
 
-    }
-}apex
 public with sharing class AccountUpdater {
     
     // Method to update account descriptions
