@@ -1,1 +1,1 @@
-//sample APex class created by Adil.
+sample Apex class by parveen.
