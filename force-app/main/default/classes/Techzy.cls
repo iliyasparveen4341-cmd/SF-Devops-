@@ -1,1 +1,1 @@
-//sample APex class created by me
+//sample APex class created by me.
